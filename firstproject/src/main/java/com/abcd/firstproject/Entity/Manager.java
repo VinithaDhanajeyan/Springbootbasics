@@ -19,8 +19,9 @@ public class Manager {
     private String name;
     private String branch;
     private String email;
-    @OneToMany(mappedBy="manager",cascade = CascadeType.ALL)
-        @JsonIgnore
+    @OneToMany
+//            (mappedBy="manager",cascade = CascadeType.ALL)
+//        @JsonIgnore
     private List<Employee> employees;
 
 
